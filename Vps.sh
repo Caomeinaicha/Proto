@@ -16,7 +16,6 @@ net.core.rmem_max=16777216
 net.core.wmem_max=16777216
 net.ipv4.tcp_slow_start_after_idle=0
 net.ipv4.tcp_mtu_probing=1
-net.core.somaxconn=4096
 net.ipv4.tcp_max_syn_backlog=4096
 net.ipv4.ip_local_port_range=1024 65535
 EOF
