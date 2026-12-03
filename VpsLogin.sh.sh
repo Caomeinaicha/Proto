@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 # Debian SSH 登录 Telegram 通知
 set -e
